@@ -6,8 +6,8 @@ Applicant review and selection for Spark SC, USC's oldest student entrepreneursh
 
 **My role:** I'm Kai Lincoln, President of Spark SC. I gathered reviewer pain points, wrote the PRD, made the product and architecture decisions, and directed the build across nine phases using Claude Code. I verified it through automated tests and full browser walkthroughs.
 
-**What it does
-**
+**What it does**
+
 - Runs all three rounds: written review, first-round interviews, and second-round deliberation
 - Gives reviewers a phone-first scoring dashboard
 - Supports fair evaluation through field visibility controls and live demographic tracking
